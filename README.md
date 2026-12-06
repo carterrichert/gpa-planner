@@ -23,3 +23,5 @@ Open `BTE320_PairProg_GpaPlanner.ipynb` and click **Open in Colab**, then Runtim
 - **Strings:** `.strip()`, `.upper()`, `.title()`, `.split()` to clean user input
 - **Exceptions:** `try`/`except`, `raise ValueError`, `assert` for weights adding to 100%
 - **Pandas:** `to_csv`, `read_csv`, `drop_duplicates`, `isnull().sum()`, `describe()`, `isin()` filtering, boxplot and bar chart
+
+Built with basic Python, OOP, and Pandas only — no external APIs, web frameworks, or machine learning.
