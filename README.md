@@ -1,6 +1,3 @@
-# gpa-planner
-BTE320 pair project — course and GPA planner
-
 # GPA Planner
 BTE320 Pair-Programming Project — Carter Richert & Hayden Hart
 
