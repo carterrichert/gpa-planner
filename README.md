@@ -1,10 +1,10 @@
 # GPA Planner
-BTE320 Pair-Programming Project — Carter Richert & Hayden Hart
+BTE320 Pair-Programming Project - Carter Richert & Hayden Hart
 
 A course and GPA planner built in Python. It tracks courses and grades, calculates your current grade and projected GPA, tells you what score you need on the final, and checks prerequisite chains. It ends with a Pandas grade report.
 
 ## How to run
-Open `BTE320_PairProg_GpaPlanner.ipynb` and click **Open in Colab**, then Runtime → Run all. The last cell starts the interactive menu.
+Open `BTE320_PairProg_GpaPlanner.ipynb` and click **Open in Colab**, then Runtime --> Run all. The last cell starts the interactive menu.
 
 ## Menu options
 1. Show courses and GPA
@@ -24,4 +24,4 @@ Open `BTE320_PairProg_GpaPlanner.ipynb` and click **Open in Colab**, then Runtim
 - **Exceptions:** `try`/`except`, `raise ValueError`, `assert` for weights adding to 100%
 - **Pandas:** `to_csv`, `read_csv`, `drop_duplicates`, `isnull().sum()`, `describe()`, `isin()` filtering, boxplot and bar chart
 
-Built with basic Python, OOP, and Pandas only — no external APIs, web frameworks, or machine learning.
+Built with basic Python, OOP, and Pandas only. No external APIs, web frameworks, or machine learning.
